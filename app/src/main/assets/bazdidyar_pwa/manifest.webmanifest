@@ -1,0 +1,15 @@
+{
+  "name": "بازدیدیار بدنه خودرو",
+  "short_name": "بازدیدیار",
+  "id": "./index.html",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f7f6",
+  "theme_color": "#0b3d2e",
+  "lang": "fa",
+  "dir": "rtl",
+  "description": "ابزار آفلاین مستندسازی بازدید اولیه بیمه بدنه خودرو",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="بازدیدیار بدنه خودرو">
+  <rect width="512" height="512" rx="112" fill="#0b3d2e"/>
+  <path d="M96 286l39-99c9-23 31-38 56-38h130c25 0 47 15 56 38l39 99v107c0 16-13 29-29 29h-20c-16 0-29-13-29-29v-12H174v12c0 16-13 29-29 29h-20c-16 0-29-13-29-29V286z" fill="#fff"/>
+  <path d="M155 270h202l-24-61c-3-8-11-13-20-13H199c-9 0-17 5-20 13l-24 61z" fill="#7fc8ad"/>
+  <circle cx="163" cy="326" r="31" fill="#0b3d2e"/><circle cx="349" cy="326" r="31" fill="#0b3d2e"/>
+  <path d="M217 318h78" stroke="#0b3d2e" stroke-width="18" stroke-linecap="round"/>
+</svg>
